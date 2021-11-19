@@ -2,7 +2,7 @@
 * Improve score logic
 * Add frequency selection feature
 * Add unit/integration tests
-* Store images and contact information
+* Store the images and contact information
 ### 2. Onboard to Layer 2
 * Research Layer2 options
   * Sidechain
