@@ -12,6 +12,7 @@
 * Research available stable coins
 * Currency selection feature
 ### 4. Mobile application
+* Deploy to Mainnetwork
 * Research on tech frameworks
   * iOS
   * Android
