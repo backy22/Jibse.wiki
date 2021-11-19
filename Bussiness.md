@@ -10,4 +10,4 @@
 
 # Organization
 - Crypto Girls DAO
- - ENS Domain
+*  ENS Domain
