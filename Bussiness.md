@@ -7,3 +7,7 @@
 # Operation
 - regulation
 - patent for our bland, service etc
+
+# Organization
+- Crypto Girls DAO
+ - ENS Domain
